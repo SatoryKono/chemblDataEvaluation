@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SourceSnapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_table_uuid",
+    "source_delta_version",
+    "release"
+  ],
+  "properties": {
+    "source_table_uuid": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "source_delta_version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "release": {
+      "type": "string",
+      "const": "37"
+    }
+  }
+}

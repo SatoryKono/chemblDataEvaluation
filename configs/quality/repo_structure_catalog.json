@@ -1,0 +1,12 @@
+{
+  "approved_roots": [
+    ".github",
+    "configs",
+    "contracts",
+    "docs",
+    "scripts",
+    "src",
+    "tests"
+  ],
+  "runtime_package": "src/chembl_data_evaluation"
+}
