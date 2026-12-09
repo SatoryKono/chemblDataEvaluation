@@ -1,0 +1,46 @@
+[importlinter]
+root_package = chembl_data_evaluation
+include_external_packages = False
+
+[importlinter:contract:domain]
+name = domain layer boundary
+type = forbidden
+source_modules = chembl_data_evaluation.domain
+forbidden_modules =
+    chembl_data_evaluation.application
+    chembl_data_evaluation.infrastructure
+    chembl_data_evaluation.composition
+    chembl_data_evaluation.interfaces
+
+[importlinter:contract:application]
+name = application layer boundary
+type = forbidden
+source_modules = chembl_data_evaluation.application
+forbidden_modules =
+    chembl_data_evaluation.infrastructure
+    chembl_data_evaluation.composition
+    chembl_data_evaluation.interfaces
+
+[importlinter:contract:infrastructure]
+name = infrastructure layer boundary
+type = forbidden
+source_modules = chembl_data_evaluation.infrastructure
+forbidden_modules =
+    chembl_data_evaluation.application
+    chembl_data_evaluation.composition
+    chembl_data_evaluation.interfaces
+
+[importlinter:contract:composition]
+name = composition layer boundary
+type = forbidden
+source_modules = chembl_data_evaluation.composition
+forbidden_modules =
+    chembl_data_evaluation.interfaces
+
+[importlinter:contract:interfaces]
+name = interfaces layer boundary
+type = forbidden
+source_modules = chembl_data_evaluation.interfaces
+forbidden_modules =
+    chembl_data_evaluation.infrastructure
+allow_indirect_imports = True
